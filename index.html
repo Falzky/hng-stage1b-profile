@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fawaz Muse - Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <article class="profile-card" data-testid="test-profile-card">
+      <section class="top-identity-area">
+        <figure class="avatar-container">
+          <img
+            src="Image/1699703881567.jpeg""
+            alt="Fawaz profile pic"
+            data-testid="test-user-avatar"
+            class="avatar-img"
+          />
+        </figure>
+
+        <header>
+          <h2 data-testid="test-user-name">Fawaz Muse</h2>
+          <p class="role-title">Front-End Engineer</p>
+          <p data-testid="test-user-bio">
+            Frontend developer transitioning from customer experience, focused
+            on building simple, responsive web experiences with JavaScript and
+            React.
+          </p>
+        </header>
+      </section>
+
+      <section class="time-container" aria-live="polite">
+        <p>
+          Current Time (ms):
+          <span class="time-display" data-testid="test-user-time"></span>
+        </p>
+      </section>
+
+      <nav class="social-nav" aria-label="Social Links">
+        <ul class="social-links" data-testid="test-user-social-links">
+          <li>
+            <a
+              href="https://github.com/Falzky"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="test-user-social-github"
+              title="Visit Fawaz on GitHub"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="feather feather-github"
+              >
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                ></path>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              href=" linkedin.com/in/fawaz-muse-5992a3163"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-testid="test-user-social-linkedin"
+              title="Visit Fawaz on LinkedIn"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="feather feather-linkedin"
+              >
+                <path
+                  d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                ></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="interests-grid">
+        <section class="interests-block hobbies-section">
+          <h3>Hobbies</h3>
+          <ul class="interest-list" data-testid="test-user-hobbies">
+            <li>Gaming</li>
+            <li>Watching Movies</li>
+            <li>Continuous Learning</li>
+          </ul>
+        </section>
+
+        <section class="interests-block dislikes-section">
+          <h3>Dislikes</h3>
+          <ul class="interest-list" data-testid="test-user-dislikes">
+            <li>Procrastination</li>
+            <li>Endless Tutorials</li>
+            <li>Spaghetti Code</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+
+    <script src="script.js"></script>
+  </body>
+</html>
